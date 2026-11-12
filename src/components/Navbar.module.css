@@ -1,0 +1,106 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  padding: 14px 0;
+}
+.navbar :global(.container) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  color: #1d1d1f;
+}
+.brand i {
+  font-size: 1.5rem;
+  color: #007aff;
+  background: rgba(0, 122, 255, 0.12);
+  padding: 6px;
+  border-radius: 12px;
+}
+.brand span {
+  background: linear-gradient(135deg, #007aff, #5856d6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+.links a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #8e8e93;
+  transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+}
+.links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #007aff;
+  border-radius: 4px;
+  transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.links a:hover { color: #1d1d1f; }
+.links a:hover::after { width: 100%; }
+.cta {
+  background: #007aff !important;
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 100px;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 14px rgba(0, 122, 255, 0.25);
+}
+.cta::after { display: none !important; }
+.cta:hover { background: #0066d9 !important; transform: scale(1.02); }
+.toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+.toggle span {
+  display: block;
+  width: 26px;
+  height: 2.5px;
+  background: #1d1d1f;
+  border-radius: 4px;
+  transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+@media (max-width: 992px) {
+  .links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 0 8px;
+    gap: 16px;
+    align-items: center;
+  }
+  .links.open { display: flex; }
+  .toggle { display: flex; }
+}
