@@ -19,16 +19,18 @@ export default function Location() {
               </div>
             </div>
           </div>
+
           <div className={styles.map}>
-            <i className="fas fa-map-location-dot"></i>
-            <p>
-              <i
-                className="fas fa-location-dot"
-                style={{ color: 'var(--apple-red)', opacity: 1 }}
-              ></i>{' '}
-              Makerere, Kampala
-            </p>
-            <span>📍 Open Mon – Sat, 8 AM – 8 PM</span>
+            <iframe
+              title="Our Location on Google Maps"
+              src="https://www.google.com/maps?q=Makerere+University+Main+Gate,+Kampala&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0, borderRadius: '16px' }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </div>
       </div>

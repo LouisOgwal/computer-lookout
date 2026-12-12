@@ -1,0 +1,33 @@
+.floatingBtn {
+  position: fixed;
+  right: 24px;
+  bottom: 168px; /* stacks above Email (96px) and WhatsApp (24px) */
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 999;
+}
+
+.floatingBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 480px) {
+  .floatingBtn {
+    right: 16px;
+    bottom: 144px;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+}
