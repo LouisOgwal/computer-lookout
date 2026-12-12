@@ -1,16 +1,42 @@
-# React + Vite
+# Computer Lookout — Repair Services Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive single-page website for a computer repair business based in Makerere, Kampala. Built with **React + Vite**, featuring a clean Apple-inspired design, multiple contact channels, and an email-based order form.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?logo=vite&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsive design** — works seamlessly on mobile, tablet, and desktop
+- **Apple-inspired UI** — frosted glass navbar, smooth animations, clean typography
+- **Multiple contact channels**
+  - 📱 Floating WhatsApp button (chat directly)
+  - ✉️ Floating Email button (opens Gmail compose)
+  - 🎵 Floating TikTok button (links to social profile)
+  - 📞 "Call Now" button in navbar (dials on mobile via `tel:` link)
+- **Order form** — captures name, email, phone, and issue, sends to business inbox via [Web3Forms](https://web3forms.com) (no backend needed)
+- **Google Maps embed** — shows exact location in Kampala
+- **Services showcase** — visual cards for each repair service
+- **Mobile menu** — hamburger-to-X animation, auto-closes on link click, resize, or ESC
+- **Accessibility** — ARIA labels, keyboard navigation, focus states
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|---|---|
+| Framework | [React 18](https://react.dev) |
+| Build tool | [Vite](https://vitejs.dev) |
+| Styling | CSS Modules |
+| Icons | [Font Awesome 6](https://fontawesome.com) |
+| Forms | [Web3Forms](https://web3forms.com) |
+| Maps | Google Maps Embed |
+| Deployment | [Vercel](https://vercel.com) |
+
+---
+
+## 📁 Project Structure
