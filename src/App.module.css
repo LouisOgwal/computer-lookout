@@ -5,9 +5,17 @@
 }
 
 :root {
-  --apple-blue: #007aff;
-  --apple-red: #ff2d55;
-  --apple-green: #34c759;
+  /* ===== Brand: Coral + Green ===== */
+  --coral: #FF6B6B;
+  --coral-dark: #E55555;
+  --green: #2ECC71;
+  --green-dark: #27AE60;
+  --brand-gradient: linear-gradient(135deg, #FF6B6B, #2ECC71);
+
+  /* ===== Aliases (existing names → current brand colors) ===== */
+  --apple-blue: #2ECC71;          /* green (nav, links, accents) */
+  --apple-red: #FF6B6B;           /* coral (buttons, highlights) */
+  --apple-green: #2ECC71;
   --apple-orange: #ff9500;
   --apple-purple: #af52de;
   --apple-gray: #8e8e93;
@@ -15,6 +23,7 @@
   --apple-dark: #1d1d1f;
   --apple-card-bg: #ffffff;
   --apple-border: #d2d2d7;
+
   --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
   --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.12);
@@ -24,37 +33,44 @@
   --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
+/* ===== Background: coral → green (no white) ===== */
 body {
   font-family: var(--font);
-  background: var(--apple-light-gray);
+  background: linear-gradient(160deg, #FFE5E5 0%, #E3F9EC 100%);
+  background-attachment: fixed;
   color: var(--apple-dark);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   scroll-behavior: smooth;
 }
 
+/* ===== Scrollbar ===== */
 ::-webkit-scrollbar { width: 8px; }
-::-webkit-scrollbar-track { background: var(--apple-light-gray); }
-::-webkit-scrollbar-thumb { background: var(--apple-blue); border-radius: 10px; }
-::-webkit-scrollbar-thumb:hover { background: #0066d9; }
+::-webkit-scrollbar-track { background: #FFE5E5; }
+::-webkit-scrollbar-thumb { background: var(--green); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--green-dark); }
 
+/* ===== Layout ===== */
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
 }
+
+/* ===== Section header helpers ===== */
 .section-tag {
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--apple-blue);
-  background: rgba(0, 122, 255, 0.10);
+  color: var(--green);
+  background: rgba(46, 204, 113, 0.10);
   padding: 6px 16px;
   border-radius: 100px;
   margin-bottom: 12px;
 }
+
 .section-title {
   font-size: clamp(2rem, 4.5vw, 3.2rem);
   font-weight: 700;
@@ -62,6 +78,7 @@ body {
   line-height: 1.1;
   margin-bottom: 16px;
 }
+
 .section-sub {
   font-size: 1.1rem;
   color: var(--apple-gray);
@@ -69,5 +86,6 @@ body {
   font-weight: 400;
   line-height: 1.7;
 }
+
 .text-center { text-align: center; }
 .mx-auto { margin-left: auto; margin-right: auto; }
