@@ -39,4 +39,3 @@ A modern, responsive single-page website for a computer repair business based in
 
 ---
 
-## 📁 Project Structure
